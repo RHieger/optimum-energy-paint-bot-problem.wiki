@@ -43,7 +43,7 @@ Time permitting, I will create a web-based application, implemented using
 - CSS (possibly including CSS transitions)
 - Flexbox and/or CSS Grid
 
-### Initial Questions and Answers
+The development process began with some [Initial Questions and Answers]().
 
 **My Questions to Landon:**
 
