@@ -51,9 +51,9 @@ During my development cycle, I have consulted some of the resources outlined bel
 
 ### [FlexBox Resources]()
 
-### [CSS Grid Resources]
+### [CSS Grid Resources]()
 
 ***
 
-[Return to Repository Index](https://github.com/RHieger/optinmum-energy-paint-bot-problem)  
+[Return to Repository Index](https://github.com/RHieger/optimum-energy-paint-bot-problem)  
 
