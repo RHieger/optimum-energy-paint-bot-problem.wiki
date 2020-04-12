@@ -4,4 +4,4 @@ Placeholder
 
 ***
 
-[Return to Wiki Home](https://github.com/RHieger/optimum-energy-paint-bot)
+[Return to Wiki Home](https://github.com/RHieger/optimum-energy-paint-bot/)
