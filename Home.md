@@ -28,4 +28,32 @@ by newlines. For example, an input file could look like this:
 > left  
 > left  
 
+### My Chosen Technology Stack
+
+1. JavaScript adhering as closely to the ECMAScript 2019 standard as is possible
+1. Node.js
+
+The end product will be a CLI-based application.
+
+### Wish List
+
+Time permitting, I will create a web-based application, implemented using
+
+- HTML
+- CSS (possibly including CSS transitions)
+- Flexbox and/or CSS Grid
+
+During my development cycle, I have consulted some of the resources outlined below:
+
+### [JavaScript Resources]()
+
+### [Node.js Resources]()
+
+### [FlexBox Resources]()
+
+### [CSS Grid Resources]
+
+***
+
+[Return to Repository Index](https://github.com/RHieger/optinmum-energy-paint-bot-problem)  
 
