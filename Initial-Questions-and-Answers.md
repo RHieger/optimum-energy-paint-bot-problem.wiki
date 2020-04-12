@@ -1,0 +1,10 @@
+# Initial Development Questions and Answers
+
+## My Questions to Landon
+
+1. What form should this program take? Do we want a web page that shows a bot character traversing a 10 x 10 grid and then reports the final position of the bot and how many squares it painted? I can certainly style a 10 x 10 grid and find some icon to use as the bot among public domain sources. But I’m not sure this would make sense. Or do we want a standalone program with text output only?  
+
+1. I would assume that if there is a 10 x 10 grid, the amount of squares painted would be 10^2 or 100, but I’m not sure that this would be right? Are we assuming that the bot paints all the squares, or would this number be variable?  
+
+1. Is there an assumed starting square (e.g. top left, bottom right, top right or bottom left) or is this random?
+The problem calls for an input file, which, I would assume, given my current focus on JavaScript and NodeJS, would require a NodeJS application. But again, I’m not sure what purpose this input file would serve. Does the program read from this file to determine which direction the bot travels?
