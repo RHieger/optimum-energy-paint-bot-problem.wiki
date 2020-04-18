@@ -14,6 +14,9 @@
 
 ### [How to parse command line arguments | Node.js](https://nodejs.org/en/knowledge/command-line/how-to-parse-command-line-arguments/)  
 
+### [Node.js File System](https://www.tutorialsteacher.com/nodejs/nodejs-file-system)  
+
+
 ***
 
 [Return to Wiki Home](https://github.com/RHieger/optimum-energy-paint-bot-problem/wiki)  
