@@ -12,6 +12,8 @@
 
 ### [File System|Node.js v13.12.0 Documentation](https://nodejs.org/dist/latest-v13.x/docs/api/fs.html#fs_fs_read_fd_options_callback)  
 
+### [How to parse command line arguments | Node.js](https://nodejs.org/en/knowledge/command-line/how-to-parse-command-line-arguments/)  
+
 ***
 
 [Return to Wiki Home](https://github.com/RHieger/optimum-energy-paint-bot-problem/wiki)  
