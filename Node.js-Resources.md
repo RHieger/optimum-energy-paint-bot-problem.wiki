@@ -14,7 +14,7 @@
 
 ### [How to parse command line arguments | Node.js](https://nodejs.org/en/knowledge/command-line/how-to-parse-command-line-arguments/)  
 
-### [Reading and Writing JSON Files](https://stackabuse.com/reading-and-writing-json-files-with-node-js/)  
+### [Reading and Writing JSON Files with Node.js](https://stackabuse.com/reading-and-writing-json-files-with-node-js/)  
 
 
 ***
