@@ -12,7 +12,7 @@
 
 ### [File System|Node.js v13.12.0 Documentation](https://nodejs.org/dist/latest-v13.x/docs/api/fs.html#fs_fs_read_fd_options_callback)  
 
-### [Reading a File Line by Line in Node.js | Stack Abuse]()
+### [Reading a File Line by Line in Node.js | Stack Abuse](https://stackabuse.com/reading-a-file-line-by-line-in-node-js/)  
 
 ### [Node.js - Reading a File Line by Line | Useful Angle](https://usefulangle.com/post/95/nodejs-read-file-line-by-line)  
 
