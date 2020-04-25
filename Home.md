@@ -45,17 +45,7 @@ Time permitting, I will create a web-based application, implemented using
 
 The development process began with some [Initial Questions and Answers](https://github.com/RHieger/optimum-energy-paint-bot-problem/wiki/Initial-Questions-and-Answers).  
 
-During my development cycle, I have consulted some of the resources outlined below:
-
-### [JavaScript Resources]()
-
-### [Node.js Resources]()
-
-### [FlexBox Resources]()
-
-### [CSS Grid Resources]()
-
-***
+I also consulted several resources covering [Node.js concepts]().
 
 [Return to Repository Index](https://github.com/RHieger/optimum-energy-paint-bot-problem)  
 
