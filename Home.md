@@ -45,7 +45,7 @@ Time permitting, I will create a web-based application, implemented using
 
 The development process began with some [Initial Questions and Answers](https://github.com/RHieger/optimum-energy-paint-bot-problem/wiki/Initial-Questions-and-Answers).  
 
-I also consulted several resources covering [Node.js concepts]().
+I also consulted several resources covering [Node.js Resources]().
 
 [Return to Repository Index](https://github.com/RHieger/optimum-energy-paint-bot-problem)  
 
